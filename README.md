@@ -28,9 +28,16 @@ cd excel-auto-etl
 pip install -r requirements.txt
 python auto_etl.py
 ```
-
 When prompted, enter the path to your Excel file (or run `python sample_data/make_data.py` first to generate a 1,000-row messy test file). The cleaned file saves in the same folder as `clean_<filename>.xlsx`.
 
+## sample terminal output
+
+================ SUMMARY =================
+Rows before cleaning : 1035
+Duplicates removed   : 25
+Rows after cleaning  : 969
+Output file          : clean_raw_data_1000.xlsx
+==========================================
 ## File Size & Speed
 This uses `openpyxl`, which is fine for normal spreadsheets but slows down on massive files:
 - **< 50k rows:** a few seconds
