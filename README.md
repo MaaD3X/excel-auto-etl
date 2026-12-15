@@ -4,7 +4,12 @@ A quick Python script I built to stop doing the same repetitive Excel cleanup ov
 
 You run it from the terminal, point it at an `.xlsx` file, answer two yes/no questions, and it outputs a cleaned copy without touching your original file.
 
-![Before and After](assets/before_after.png)
+### Before
+![Before](assets/Raw%20Data-Before.png)
+
+### After
+![After](assets/Clean%20Data-After.png)
+
 
 ## What it actually does
 - Trims spaces from column headers and text cells, and fixes double spaces inside text.
