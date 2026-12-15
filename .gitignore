@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Excel files (prevents accidentally uploading private data)
+*.xlsx
+*.xls
