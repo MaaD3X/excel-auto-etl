@@ -30,14 +30,27 @@ python auto_etl.py
 ```
 When prompted, enter the path to your Excel file (or run `python sample_data/make_data.py` first to generate a 1,000-row messy test file). The cleaned file saves in the same folder as `clean_<filename>.xlsx`.
 
-## sample terminal output
+### Example Output
+
+```text
+==========================================
+           AUTO-ETL FOR EXCEL
+==========================================
+
+Enter Excel file name or full path (e.g., raw_data.xlsx): raw_data_1000.xlsx
+Convert negative numbers to positive? (y/n): y
+Cap extreme numeric outliers? (y/n): y
+
+Loaded 1035 rows and 10 columns. Cleaning...
 
 ================ SUMMARY =================
-Rows before cleaning : 1035
-Duplicates removed   : 25
-Rows after cleaning  : 969
-Output file          : clean_raw_data_1000.xlsx
+Rows before cleaning: 1035
+Duplicates removed: 25
+Rows after cleaning: 969
+Output file: clean_raw_data_1000.xlsx
 ==========================================
+
+
 ## File Size & Speed
 This uses `openpyxl`, which is fine for normal spreadsheets but slows down on massive files:
 - **< 50k rows:** a few seconds
