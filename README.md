@@ -10,7 +10,6 @@ You run it from the terminal, point it at an `.xlsx` file, answer two yes/no que
 ### After
 ![After](assets/Clean%20Data-After.png)
 
-
 ## What it actually does
 - Trims spaces from column headers and text cells, and fixes double spaces inside text.
 - Drops completely blank rows and exact duplicate rows.
@@ -28,6 +27,7 @@ cd excel-auto-etl
 pip install -r requirements.txt
 python auto_etl.py
 ```
+
 When prompted, enter the path to your Excel file (or run `python sample_data/make_data.py` first to generate a 1,000-row messy test file). The cleaned file saves in the same folder as `clean_<filename>.xlsx`.
 
 ### Example Output
@@ -49,7 +49,7 @@ Duplicates removed: 25
 Rows after cleaning: 969
 Output file: clean_raw_data_1000.xlsx
 ==========================================
-
+```
 
 ## File Size & Speed
 This uses `openpyxl`, which is fine for normal spreadsheets but slows down on massive files:
